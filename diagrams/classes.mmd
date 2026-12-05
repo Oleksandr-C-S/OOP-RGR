@@ -1,0 +1,8 @@
+classDiagram
+Program ..> MainForm
+MainForm --> ProjectAnalyzer
+MainForm --> DiagramCanvas
+ProjectAnalyzer ..> UmlModel
+DiagramCanvas --> UmlModel
+UmlModel --> UmlClass
+UmlModel --> UmlLink
